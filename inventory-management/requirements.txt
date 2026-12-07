@@ -1,0 +1,2 @@
+# No third-party packages are needed.
+# Tkinter, sqlite3, hashlib, csv and datetime all ship with Python.
